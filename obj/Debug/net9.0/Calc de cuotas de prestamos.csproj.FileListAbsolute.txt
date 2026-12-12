@@ -1,0 +1,14 @@
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\Calc de cuotas de prestamos.GeneratedMSBuildEditorConfig.editorconfig
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\Calc de cuotas de prestamos.AssemblyInfoInputs.cache
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\Calc de cuotas de prestamos.AssemblyInfo.cs
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\Calc de cuotas de prestamos.csproj.CoreCompileInputs.cache
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\bin\Debug\net9.0\Calc de cuotas de prestamos.exe
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\bin\Debug\net9.0\Calc de cuotas de prestamos.deps.json
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\bin\Debug\net9.0\Calc de cuotas de prestamos.runtimeconfig.json
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\bin\Debug\net9.0\Calc de cuotas de prestamos.dll
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\bin\Debug\net9.0\Calc de cuotas de prestamos.pdb
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\Calc de cuotas de prestamos.dll
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\refint\Calc de cuotas de prestamos.dll
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\Calc de cuotas de prestamos.pdb
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\Calc de cuotas de prestamos.genruntimeconfig.cache
+F:\Diseno Web\Aprendizaje de C# .NET\Calc de cuotas de prestamos\Calc de cuotas de prestamos\obj\Debug\net9.0\ref\Calc de cuotas de prestamos.dll
